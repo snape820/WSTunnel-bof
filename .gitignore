@@ -1,0 +1,10 @@
+# Build and local diagnostic artifacts
+/build/
+/dist/
+
+# Internal handoff notes (contain local environment details)
+/HANDOFF.md
+
+# Python caches
+__pycache__/
+*.py[cod]
